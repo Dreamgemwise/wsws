@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/sun/demo08_ws/devel/include/**",
+        "/home/sun/catkin_ws/devel/include/**",
+        "/usr/local/include/**",
+        "/opt/ros/melodic/include/**",
+        "/home/sun/demo08_ws/src/arm_controllers/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ikfast_plugins/elfin10_ikfast_plugin/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ikfast_plugins/elfin15_ikfast_plugin/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ikfast_plugins/elfin3_ikfast_plugin/include/**",
+        "/home/sun/demo08_ws/src/elfin3_velocity_ctrl/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ikfast_plugins/elfin5_ikfast_plugin/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ikfast_plugins/elfin5_l_ikfast_plugin/elfin5_l_ikfast_plugin/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_basic_api/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ethercat_driver/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_hardware_interface/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_kinematic_solver/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_postrq_joint_trajectory_controller/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_posvel_joint_trajectory_controller/include/**",
+        "/home/sun/demo08_ws/src/elfin_robot/elfin_ros_control/include/**",
+        "/home/sun/demo08_ws/src/ftdata/include/**",
+        "/home/sun/demo01_ws/src/helloworld/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/devel
+
+Name: elfin_description_github
+Description: Description of elfin_description_github
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

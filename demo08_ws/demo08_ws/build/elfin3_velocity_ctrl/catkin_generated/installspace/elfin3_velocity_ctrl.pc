@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/install
+
+Name: elfin3_velocity_ctrl
+Description: Description of elfin3_velocity_ctrl
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: controller_interface hardware_interface pluginlib roscpp

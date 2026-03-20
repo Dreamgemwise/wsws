@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/devel
+
+Name: elfin_basic_api
+Description: Description of elfin_basic_api
+Version: 0.0.0
+Cflags: -I/home/sun/demo08_ws/devel/include -I/home/sun/demo08_ws/src/elfin_robot/elfin_basic_api/include
+Libs: -L${prefix}/lib -lelfin_basic_api
+Requires: moveit_core moveit_ros_planning moveit_ros_planning_interface roscpp rospy tf tf_conversions

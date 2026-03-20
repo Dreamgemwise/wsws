@@ -1,0 +1,23 @@
+{
+    "items": [
+        {
+            "position": [
+                11.0, 
+                12.0
+            ], 
+            "rectangle_size": [
+                68, 
+                80
+            ], 
+            "type": "font", 
+            "name": "zhou1", 
+            "canvas_id": 161
+        }
+    ], 
+    "params": {
+        "coord_x": "765.817", 
+        "coord_y": "-79.473", 
+        "coord_theta": "-120.913", 
+        "coord_z": "-0.58"
+    }
+}

@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/devel
+
+Name: arm_controllers
+Description: Description of arm_controllers
+Version: 0.0.3
+Cflags: -I/home/sun/demo08_ws/devel/include -I/home/sun/demo08_ws/src/arm_controllers/include
+Libs: -L${prefix}/lib -larm_controllers
+Requires: angles controller_interface control_msgs urdf kdl_parser realtime_tools dynamic_reconfigure elfin_hardware_interface message_runtime roscpp std_msgs

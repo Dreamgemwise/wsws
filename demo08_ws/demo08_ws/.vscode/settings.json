@@ -1,0 +1,17 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/sun/demo08_ws/devel/lib/python2.7/dist-packages",
+        "/home/sun/catkin_ws/devel/lib/python2.7/dist-packages",
+        "/opt/ros/melodic/lib/python2.7/dist-packages",
+        "/usr/local/lib/python2.7/dist-packages",
+        "/opt/openrobots/lib/python2.7/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/sun/demo08_ws/devel/lib/python2.7/dist-packages",
+        "/home/sun/catkin_ws/devel/lib/python2.7/dist-packages",
+        "/opt/ros/melodic/lib/python2.7/dist-packages",
+        "/usr/local/lib/python2.7/dist-packages",
+        "/opt/openrobots/lib/python2.7/site-packages"
+    ],
+    "cmake.sourceDirectory": "/home/sun/demo08_ws/src/arm_controllers"
+}

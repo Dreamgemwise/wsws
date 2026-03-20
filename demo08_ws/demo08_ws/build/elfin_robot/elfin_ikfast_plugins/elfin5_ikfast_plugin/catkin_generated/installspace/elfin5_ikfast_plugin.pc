@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/install
+
+Name: elfin5_ikfast_plugin
+Description: Description of elfin5_ikfast_plugin
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: moveit_core pluginlib roscpp tf_conversions tf2_kdl tf2_eigen eigen_conversions

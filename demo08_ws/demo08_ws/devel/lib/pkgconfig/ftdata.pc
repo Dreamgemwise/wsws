@@ -1,0 +1,8 @@
+prefix=/home/sun/demo08_ws/devel
+
+Name: ftdata
+Description: Description of ftdata
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib -lftdata
+Requires: diagnostic_updater roscpp sensor_msgs geometry_msgs soem

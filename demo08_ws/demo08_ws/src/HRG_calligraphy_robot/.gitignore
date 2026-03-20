@@ -1,0 +1,7 @@
+*.pyc
+*.csv
+.vscode/
+misc/default_workspace.json
+calligraphy_lib/fonts/*
+calligraphy_lib/strokes/*
+calligraphy_lib/records/*
